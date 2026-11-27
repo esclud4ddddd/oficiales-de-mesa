@@ -103,7 +103,7 @@ h2{font-family:var(--f-display);font-weight:700;font-size:.95rem;letter-spacing:
 .cw-ic{width:56px;font-size:44px;color:#333;display:grid;place-items:center}
 .cw-hn{width:106px;background:#2dbb4a;color:#fff;font-size:34px;border-radius:3px}
 .cw-r2{align-items:center}.cw-st{height:100%;width:96px}.cw-rd.run,.cw-gn.run{background:#7a1717}
-.cw-d24{width:104px;text-align:center;color:#c8332f;font-size:44px;font-weight:300;font-variant-numeric:tabular-nums}
+.cw-b[data-a="l24"],.cw-b[data-a="l14"],.cw-b[data-a="s24"]{opacity:.45}.cw-d24{width:104px;text-align:center;color:#c8332f;font-size:44px;font-weight:300;font-variant-numeric:tabular-nums}
 .cw-pe{display:flex;flex-direction:column;align-items:center;justify-content:center;width:62px;height:100%;color:#667}.cw-pe small{font-size:12px}.cw-pe strong{font-size:36px;font-weight:300;color:#222;line-height:1}
 .cw-sw{width:92px;height:62px;background:#7d7f84;color:#fff;font-size:26px;border-radius:2px}
 .cw-fr{display:flex;flex-direction:column;align-items:center;color:#2db54a;font-size:11px;line-height:1.1;width:54px}.cw-fr i{font-style:normal;font-size:10px}
@@ -463,10 +463,12 @@ body.fs{overflow:hidden}
 #anotador .gx-card.sel{border-color:#2fd27a;box-shadow:0 0 0 2px rgba(47,210,122,.5)}
 #anotador .gx-card.out{opacity:1;background:#ffd9d9;border-color:#d71f1f}#anotador .gx-card.out .jer svg.gx-js{fill:#d71f1f;stroke:#7a0b0b}#anotador .gx-card.out .no{color:#fff!important}#anotador .gx-card.out .fl,#anotador .gx-card.out .fn{color:#d71f1f}
 #anotador .gx-card.empty{background:rgba(255,255,255,.12);align-items:center;justify-content:center;color:#9fb3d6;font-size:12px;font-weight:700}
-#anotador .gx-card .jer{position:relative;flex:1;width:100%;height:100%;background:transparent;border:0;padding:0 clamp(6px,1vw,14px);display:flex;align-items:center;justify-content:space-between;touch-action:manipulation}
-#anotador .gx-fc{font-weight:800;font-size:clamp(10px,2.8vh,18px);color:#333;display:flex;gap:3px;align-items:baseline}
-#anotador .gx-fc b{font-weight:800}
-#anotador .gx-card .no{font-weight:800;font-size:clamp(15px,4.8vh,38px);line-height:1;margin:0;font-variant-numeric:tabular-nums}
+#anotador .gx-card .jer{position:relative;flex:1;width:100%;height:100%;background:transparent;border:0;padding:0 clamp(6px,1vw,14px);display:flex;align-items:center;justify-content:center;touch-action:manipulation}
+#anotador .gx-fc{position:absolute;left:0;right:0;bottom:clamp(3px,.9vh,8px);display:flex;justify-content:center;gap:clamp(3px,.8vw,9px);pointer-events:none}
+#anotador .gx-fc i{display:block;width:clamp(6px,1.45vh,11px);height:clamp(6px,1.45vh,11px);border-radius:50%;background:#dfe3ea}
+#anotador .gx-fc i.on{background:#2b3446}
+#anotador .gx-card.out .gx-fc i.on{background:#d71f1f}
+#anotador .gx-card .no{position:relative;z-index:1;font-weight:800;font-size:clamp(13px,3.2vh,28px);line-height:1;margin:0 0 clamp(7px,2vh,15px);font-variant-numeric:tabular-nums}
 #anotador .gx-card.t0 .no{color:#e5372b}#anotador .gx-card.t1 .no{color:#22b5c8}
 #anotador .gx-card .capb{background:#f08a1c;color:#fff;border-radius:50%;text-align:center;font-style:normal;position:absolute;top:3px;right:5px;width:clamp(12px,2.8vh,18px);height:clamp(12px,2.8vh,18px);font:800 clamp(8px,1.8vh,11px)/clamp(12px,2.8vh,18px) system-ui,sans-serif}
 #anotador .gx-row{flex:none;display:flex;align-items:center;gap:clamp(4px,.8vw,10px);font-weight:800;font-size:clamp(11px,2.8vh,18px)}
@@ -490,11 +492,11 @@ body.fs{overflow:hidden}
 #anotador .gx-tabs{flex:none;display:flex;background:rgba(0,0,0,.35);border-radius:8px;overflow-x:auto}
 #anotador .gx-tab{flex:1 1 0;min-width:max-content;background:transparent;border:0;border-bottom:3px solid transparent;color:#cfe0f7;font-weight:700;letter-spacing:.06em;font-size:clamp(9px,2.5vh,13px);padding:clamp(3px,1vh,9px) 10px}
 #anotador .gx-tab[aria-selected=true]{color:#fff;border-bottom-color:#2fd27a}
-#anotador .gx-card .jer svg.gx-js{display:block;position:absolute;left:50%;top:50%;height:min(13.5vh,150px);width:auto;transform:translate(-50%,-50%);fill:none;stroke:#c4cad6;stroke-width:2.4;pointer-events:none}
+#anotador .gx-card .jer svg.gx-js{display:block;position:absolute;left:50%;top:50%;height:94%;width:min(62%,170px);transform:translate(-50%,-50%);fill:none;stroke:#c4cad6;stroke-width:2.4;pointer-events:none}
 #anotador .gx-card.t0 .jer svg.gx-js{stroke:#f2c2bd}#anotador .gx-card.t1 .jer svg.gx-js{stroke:#b5e3ea}
 #anotador .gx-card .jer{justify-content:flex-start}
 #anotador .gx-card .no{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%)}
-#anotador .gx-fc{position:relative;z-index:1}
+#anotador .gx-fc{z-index:1}
 .ga-mod.ck{background:rgba(0,0,0,.55);display:grid;place-items:center;padding:8px;z-index:20}
 .ck-w{background:#fff;color:#111;border-radius:6px;width:min(94%,640px);max-height:96%;overflow:auto;padding:clamp(8px,2vh,18px) clamp(12px,3vw,40px);display:flex;flex-direction:column;gap:clamp(4px,1.5vh,14px)}
 .er-t{color:#c1281c}.ck-w .er-s{font-size:clamp(12px,2.8vh,16px)}.ga-mod.ck.er{z-index:40}
@@ -749,7 +751,7 @@ body.fs{overflow:hidden}
 .cb-m{flex:none;margin:0;text-align:center;font-weight:700;font-size:clamp(12px,2.6vh,16px)}.cb-m.ko{color:#ff6b5e}.cb-m.wa{color:#ffc25a}.cb-m.ok{color:#8fe08f}
 .cb-g{flex:1;min-height:0;overflow:auto;display:flex;flex-wrap:wrap;gap:clamp(8px,2vh,18px);justify-content:center;align-content:center;padding:6px}
 .cb-p{position:relative;width:clamp(96px,22vw,150px);height:clamp(60px,15vh,90px);background:#fff;border:4px solid #fff;border-radius:8px;display:flex;align-items:center;justify-content:center;gap:14px;cursor:pointer;font:inherit;padding:0}
-.cb-p.on{border-color:#37b34a}.cb-p.out{opacity:.4}.cb-p:disabled{cursor:not-allowed}
+.cb-p.t0{background:var(--c0,#e5372b);border-color:var(--c0,#e5372b)}.cb-p.t1{background:var(--c1,#1ea0e8);border-color:var(--c1,#1ea0e8)}.cb-p.t0 .cb-n{color:var(--s0,#fff)}.cb-p.t1 .cb-n{color:var(--s1,#fff)}.cb-p.t0 .cb-c,.cb-p.t1 .cb-c{color:#ffd24a}.cb-p.t0 .cb-f,.cb-p.t1 .cb-f{color:#fff}.cb-p.t0 .cb-f small,.cb-p.t1 .cb-f small{color:#ffe0d6}.cb-p.on{border-color:#37b34a}.cb-p.on{box-shadow:0 0 0 3px #fff}.cb-p.out{opacity:.4}.cb-p:disabled{cursor:not-allowed}
 .cb-p:focus-visible{outline:3px solid #e67e0e;outline-offset:2px}
 .cb-f{position:absolute;left:8px;bottom:6px;display:flex;flex-direction:column;align-items:flex-start;font-weight:800;font-size:clamp(13px,2.6vh,18px);color:#222;line-height:1}.cb-f small{color:#b5482c;font-size:.8em}
 .cb-n{font-weight:800;font-size:clamp(28px,7vh,46px);color:#1ea0e8;line-height:1;margin-left:18px}
@@ -1051,7 +1053,7 @@ dl.fn dt{font-weight:500} dl.fn dd{margin:0;color:var(--muted);font-size:14px}
 .sc-log{margin:10px 0 0;padding-left:22px;font-size:14px;max-height:170px;overflow:auto}.sc-log li{margin:0 0 4px}.sc-log .t0 b{color:#ff8a80}.sc-log .t1 b{color:#6ec6ff}.sc-log .miss{color:#ffc7c1}
 .sc-end{margin-top:10px;font:inherit;font-size:13px;background:transparent;border:1px solid #3a5a8f;color:#cfe0f7;border-radius:8px;padding:6px 10px;cursor:pointer}
 #nt-ret{position:fixed;left:50%;bottom:18px;transform:translateX(-50%);z-index:80;font:inherit;font-weight:800;font-size:15px;border:2px solid #fff;border-radius:999px;padding:12px 22px;background:#c2410c;color:#fff;box-shadow:0 4px 14px rgba(0,0,0,.35);cursor:pointer}#nt-ret[hidden]{display:none}
-#btn-n-test{border:2px solid #ff1744!important;box-shadow:0 0 6px #ff1744,0 0 14px rgba(255,23,68,.65),inset 0 0 8px rgba(255,23,68,.35);animation:ntneon 2.2s ease-in-out infinite}#btn-n-test .tg{background:#ff1744!important;color:#fff!important}
+#btn-n-drive{text-decoration:none;border:2px solid #ffd24a!important;background:rgba(255,210,74,.14)!important;box-shadow:0 0 6px #ffd24a,0 0 14px rgba(255,210,74,.6),inset 0 0 8px rgba(255,210,74,.3)}#btn-n-drive .tg{background:#ffd24a!important;color:#111!important}#btn-n-test{border:2px solid #ff1744!important;box-shadow:0 0 6px #ff1744,0 0 14px rgba(255,23,68,.65),inset 0 0 8px rgba(255,23,68,.35);animation:ntneon 2.2s ease-in-out infinite}#btn-n-test .tg{background:#ff1744!important;color:#fff!important}
 @keyframes ntneon{0%,100%{box-shadow:0 0 5px #ff1744,0 0 12px rgba(255,23,68,.55),inset 0 0 6px rgba(255,23,68,.3)}50%{box-shadow:0 0 9px #ff1744,0 0 22px rgba(255,23,68,.9),inset 0 0 12px rgba(255,23,68,.45)}}
 @media (prefers-reduced-motion:reduce){#btn-n-test{animation:none}}
 .nt-i{color:var(--muted);margin:0 0 12px}.nt-b{display:flex;flex-wrap:wrap;gap:10px;margin:12px 0}.nt-go{font:inherit;font-weight:800;border:0;border-radius:10px;padding:13px 18px;background:#c2410c;color:#fff;cursor:pointer}.nt-go.alt{background:#334e7a}
@@ -1146,7 +1148,7 @@ body.sp-open{overflow:hidden}
 
 <div id="news" class="news" role="dialog" aria-modal="true" aria-labelledby="news-t" hidden>
   <div class="news-box"><h2 id="news-t">Novedades</h2>
-    <ul><li>Se crea el cronómetro y marcador de <b>A Casqueira</b>.</li><li>El marcador de <b>Caranza</b> se sincroniza con su cronómetro.</li><li>Acta digital: nuevo <b>partido automático</b> y se actualiza la visualización del acta.</li><li>Cronómetros de <b>Caranza</b> y <b>A Casqueira</b>: se programa el tiempo de partido con F1, F4, F5 y Resta, como en la consola real.</li><li>Acta digital: botones laterales que se recogen y cambio de cuarto desde el indicador.</li><li>Se crea el cronómetro y marcador de <b>Sada y Neda</b>.</li><li>Se añade el marcador de <b>San Juan</b>, sincronizado con su cronómetro.</li><li>Nuevos cronómetros: <b>Tirso de Molina</b>, <b>Batallones</b>, <b>As Pontes Monte Caxado</b> (con su marcador), <b>Ponte dos Brozos</b> y <b>Sedes</b>.</li></ul>
+    <ul><li data-n="n1">Se crea el cronómetro y marcador de <b>A Casqueira</b>.</li><li data-n="n2">El marcador de <b>Caranza</b> se sincroniza con su cronómetro.</li><li data-n="n3">Acta digital: nuevo <b>partido automático</b> y se actualiza la visualización del acta.</li><li data-n="n4">Cronómetros de <b>Caranza</b> y <b>A Casqueira</b>: se programa el tiempo de partido con F1, F4, F5 y Resta, como en la consola real.</li><li data-n="n5">Acta digital: botones laterales que se recogen y cambio de cuarto desde el indicador.</li><li data-n="n6">Se crea el cronómetro y marcador de <b>Sada y Neda</b>.</li><li data-n="n7">Se añade el marcador de <b>San Juan</b>, sincronizado con su cronómetro.</li><li data-n="n8">Nuevos cronómetros: <b>Tirso de Molina</b>, <b>Batallones</b>, <b>As Pontes Monte Caxado</b> (con su marcador), <b>Ponte dos Brozos</b> y <b>Sedes</b>.</li><li data-n="n9">Acta digital: las faltas de cada jugador se ven como círculos, y en el cambio de jugadores los dorsales salen con el color de su equipo.</li><li data-n="n10">Partido automático: se abre con la categoría ya elegida y solo ofrece el número de jugadores que admite cada categoría.</li><li data-n="n11">Normativa: nuevo acceso a la carpeta de documentos en Drive.</li></ul>
     <button type="button" class="news-ok" id="news-ok">Visto</button></div>
 </div>
 
@@ -1202,6 +1204,7 @@ body.sp-open{overflow:hidden}
       <button type="button" class="tile" id="btn-n-fiba-crono" data-box="n-fiba-crono" aria-expanded="false" aria-controls="n-fiba-crono"><span class="tn">Cronometrador</span><span class="td">Relojes y señales</span><span class="tg">FIBA</span></button>
       <button type="button" class="tile" id="btn-n-fiba-24" data-box="n-fiba-24" aria-expanded="false" aria-controls="n-fiba-24"><span class="tn">Operador de 24 s</span><span class="td">Reinicios a 24 y 14 s</span><span class="tg">FIBA</span></button>
       <button type="button" class="tile" id="btn-n-test" data-box="n-test" aria-expanded="false" aria-controls="n-test"><span class="tn">Test de normativa</span><span class="td">Preguntas y supuestos de todo lo anterior</span><span class="tg">TEST</span></button>
+      <a class="tile" id="btn-n-drive" href="https://drive.google.com/drive/folders/1nA8Ztm4KLVnwx7tx4zZNMRJZJshdxiD4" target="_blank" rel="noopener"><span class="tn">Carpeta de documentos</span><span class="td">Material y archivos en Google Drive</span><span class="tg">DRIVE</span></a>
     </div>
     <p class="menu-t menu-t3" id="menu-sim">Simulacros</p>
     <p class="menu-n">Practica con ejercicios guiados. Aquí no se guarda nada: es solo para entrenar.</p>
@@ -1949,6 +1952,8 @@ body.sp-open{overflow:hidden}
 </div>
 
 <script>
+/* instantánea de la página original para el modo edición */
+(function(){let n=0;document.querySelectorAll('*').forEach(function(e){e.setAttribute('data-eid',++n)});window.__PRISTINE='<!doctype html>\n'+document.documentElement.outerHTML})();
 /* audio en móvil: un único contexto que se desbloquea con el primer toque */
 (function(){const A=window.AudioContext||window.webkitAudioContext;if(!A)return;let shared=null;
 const get=function(){if(!shared||shared.state==='closed')shared=new A();return shared};
@@ -4154,7 +4159,7 @@ scr.innerHTML=list(0)+team(0)+team(1)+list(1)+
  '<button type="button" class="cw-b cw-ic" data-a="undo" aria-label="Deshacer última acción">&#8630;</button>'+
  '<button type="button" class="cw-b cw-ic" data-a="gear" aria-label="Ajustes">&#9881;</button>'+
  '<button type="button" class="cw-b cw-hn" data-a="horn" aria-label="Claxon (mantener pulsado)">&#128266;</button></div>'+
- '<div class="cw-r2"><button type="button" class="cw-b cw-rd cw-st" data-a="s24">START</button><div class="cw-d24" data-d24>24.0</div>'+
+ '<div class="cw-r2"><button type="button" class="cw-b cw-rd cw-st" data-a="s24">START</button><div class="cw-d24" data-d24></div>'+
  '<button type="button" class="cw-b cw-pe" data-a="per" aria-label="Siguiente período"><small>periodo</small><strong data-per>1</strong></button>'+
  '<button type="button" class="cw-b cw-sw" data-a="poss" aria-label="Posesión: cambiar flecha">&#9664;&#9654;</button>'+
  '<div class="cw-fr"><i>&#9660;</i><small data-len>10:00</small><small>frame</small></div>'+
@@ -4188,7 +4193,7 @@ function render(){const on=S.on;
   q('[data-per]').textContent=on?perName():'';
   q('[data-len]').textContent=on?pad(S.len,2)+':00':'';
   q('[data-gc]').textContent=!on?'':S.lamp?'88:88.8':clk(S.t);
-  q('[data-d24]').textContent=!on?'':S.lamp?'88.8':(S.t24/10).toFixed(1);
+  q('[data-d24]').textContent='';
   q('.cw-gs').textContent=S.running?'STOP':'START';q('.cw-st').textContent=S.run24?'STOP':'START';
   q('.cw-gs').classList.toggle('run',S.running);q('.cw-st').classList.toggle('run',S.run24);
   q('[data-gc]').classList.toggle('low',on&&S.t<=600&&S.t>0);
@@ -4220,9 +4225,9 @@ const A={
  tm(i){if(!ok())return;if(S.tm[i]>=capTM()){log('Tiempos muertos agotados ('+WH[i]+').');return}snap();S.tm[i]++;S.running=false;S.run24=false;log('Tiempo muerto '+WH[i]+' ('+S.tm[i]+'). Reloj parado.')},
  poss(){if(!ok())return;snap();S.poss=S.poss===1?2:1;log('Flecha de posesión: '+WH[S.poss-1]+'.')},
  undo(){if(!ok())return;const h=hist.pop();if(!h){log('Nada que deshacer.');return}Object.assign(S,JSON.parse(h));S.running=false;S.run24=false;log('Última acción deshecha.')},
- l24(){if(!ok())return;S.t24=240;S.run24=false;log('LOAD 24s: 24 s cargados.')},
- l14(){if(!ok())return;S.t24=140;S.run24=false;log('LOAD 14s: 14 s cargados.')},
- s24(){if(!ok())return;if(S.run24){S.run24=false;log('Reloj de 24 s parado en '+(S.t24/10).toFixed(1)+'.');return}if(S.t24===0){log('A cero. Pulsa LOAD 24s o LOAD 14s.');return}S.run24=true;acc=0;lastTs=performance.now();log('Reloj de 24 s en marcha.')},
+ l24(){if(!ok())return;log('El reloj de 24 s está desactivado en esta consola.')},
+ l14(){if(!ok())return;log('El reloj de 24 s está desactivado en esta consola.')},
+ s24(){if(!ok())return;log('El reloj de 24 s está desactivado en esta consola.');return;if(S.run24){S.run24=false;log('Reloj de 24 s parado en '+(S.t24/10).toFixed(1)+'.');return}if(S.t24===0){log('A cero. Pulsa LOAD 24s o LOAD 14s.');return}S.run24=true;acc=0;lastTs=performance.now();log('Reloj de 24 s en marcha.')},
  sg(){if(!ok())return;if(S.running){S.running=false;S.run24=false;log('Reloj de partido parado en '+clk(S.t)+'. El de 24 s también.');return}if(S.t===0){log('El reloj está a cero. Pasa al siguiente período.');return}S.running=true;acc=0;lastTs=performance.now();log('Reloj de partido en marcha.')},
  per(){if(!ok())return;if(S.per>=8){log('Último período posible.');return}S.per++;S.running=false;S.run24=false;S.t=plen();S.fl=[0,0];if(S.per===3||S.per>4)S.tm=[0,0];S.t24=240;log('Comienza '+(S.per<=4?'el período '+S.per:'la prórroga '+(S.per-4))+'. Faltas de equipo a cero.')},
  pper(){if(!ok())return;if(S.per<=1)return;S.per--;S.running=false;S.run24=false;S.t=plen();log('Vuelves al período '+S.per+'.')},
@@ -4330,7 +4335,7 @@ function gxSide(ti,pos){const t=TM(ti);return '<div class="gx-f t'+ti+' p'+pos+'
 function gxScore(ti){return '<div class="gx-sc t'+ti+'" aria-label="Puntos '+who(ti)+': '+TM(ti).score+'">'+segSvg(String(TM(ti).score),'sc')+'</div>'}
 function gxCard(ti,k){const t=TM(ti),pi=t.court[k];if(pi==null)return k>=MAXC?'':'<div class="gx-card t'+ti+' empty"><span>LIBRE</span></div>';const p=t.players[pi];const sel=UI.sel&&UI.sel.t===ti&&UI.sel.i===pi;
   return '<div class="gx-card t'+ti+(sel?' sel':'')+(p.out?' out':'')+'"><button type="button" class="jer" data-act="sel" data-k="'+k+'" data-t="'+ti+'" data-p="'+pi+'" aria-pressed="'+(sel?'true':'false')+'" aria-label="Jugador '+p.n+' '+who(ti)+', '+p.pts+' puntos, '+p.f.length+' faltas'+(p.out?', eliminado':'')+'">'+
-   '<svg class="gx-js" viewBox="0 0 100 100" aria-hidden="true" preserveAspectRatio="xMidYMid meet"><path d="M30 8 Q50 26 70 8 L92 22 L82 44 L74 40 V92 H26 V40 L18 44 L8 22 Z" stroke-linejoin="round"/></svg><span class="gx-fc">F<b>'+p.f.length+'</b></span><span class="no">'+p.n+'</span>'+(p.cap?'<i class="capb" aria-hidden="true">C</i>':'')+'</button></div>'}
+   '<svg class="gx-js" viewBox="0 0 100 100" aria-hidden="true" preserveAspectRatio="none"><path d="M27 2H37Q50 34 63 2H73Q73 27 90 42V98H10V42Q27 27 27 2Z" stroke-linejoin="round"/></svg><span class="gx-fc" aria-hidden="true">'+[0,1,2,3,4].map(function(d){return '<i'+(d<p.f.length?' class="on"':'')+'></i>'}).join('')+'</span><span class="no">'+p.n+'</span>'+(p.cap?'<i class="capb" aria-hidden="true">C</i>':'')+'</button></div>'}
 function gxRow(ti,lab,kind,n,cnt,al){return '<div class="gx-row t'+ti+'"><span>'+lab+'</span>'+gxDots(ti,kind,n,cnt,al)+'</div>'}
 function gxCol(ti){const t=TM(ti);return '<div class="gx-col t'+ti+'"><button type="button" class="gx-tag t'+ti+'" data-act="cbteam" data-t="'+ti+'" aria-label="Cambio de jugadores '+who(ti)+': ver jugadores en pista">'+(ti?'VIS.':'LOC.')+'</button>'+
   [0,1,2,3,4].map(k=>gxCard(ti,k)).join('')+gxRow(ti,'ENT:','coach',3,t.coach,'Falta de entrenador')+gxRow(ti,'AYU:','ayu',3,t.ayu||0,'Falta de ayudante')+'</div>'}
@@ -4601,7 +4606,7 @@ function cbHtml(m){const t=TM(m.t),n=m.sel.length,
   ord=t.players.map((p,i)=>i).sort((a,b)=>{const x=parseInt(t.players[a].n,10),y=parseInt(t.players[b].n,10);return (isNaN(x)?999:x)-(isNaN(y)?999:y)});
   const msg=n>MAXC?'<p class="cb-m ko">OJO: tienes más de '+MAXC+' jugadores marcados. No podrás continuar hasta dejar '+MAXC+'.</p>':n<MAXC?'<p class="cb-m wa">OJO: tienes menos de '+MAXC+' jugadores marcados ('+n+'). Puedes continuar.</p>':'<p class="cb-m ok">'+MAXC+' jugadores en pista.</p>';
   const cards=ord.map(i=>{const p=t.players[i],on=m.sel.indexOf(i)>=0;
-    return '<button type="button" class="cb-p'+(on?' on':'')+(p.out?' out':'')+'" data-act="cbtog" data-v="'+i+'" aria-pressed="'+on+'"'+(p.out&&!on?' disabled':'')+' aria-label="Jugador '+esc(p.n)+(p.cap?', capitán':'')+', '+p.f.length+' faltas"><span class="cb-f"><small>F</small>'+p.f.length+'</span><span class="cb-n">'+esc(p.n)+'</span>'+(p.cap?'<i class="cb-c">C</i>':'')+'</button>'}).join('');
+    return '<button type="button" class="cb-p t'+m.t+(on?' on':'')+(p.out?' out':'')+'" data-act="cbtog" data-v="'+i+'" aria-pressed="'+on+'"'+(p.out&&!on?' disabled':'')+' aria-label="Jugador '+esc(p.n)+(p.cap?', capitán':'')+', '+p.f.length+' faltas"><span class="cb-f"><small>F</small>'+p.f.length+'</span><span class="cb-n">'+esc(p.n)+'</span>'+(p.cap?'<i class="cb-c">C</i>':'')+'</button>'}).join('');
   return '<div class="ga-mod cb"><div class="cb-w" role="dialog" aria-modal="true" aria-label="Cambio de jugadores '+who(m.t)+'"><button type="button" class="cb-clr" data-act="cbclr">LIMPIAR SELECCIÓN</button>'+msg+'<div class="cb-g">'+cards+'</div><button type="button" class="cb-x" data-act="cbclose">CERRAR</button></div></div>'}
 function cbApply(){const m=UI.modal,t=TM(m.t),old=t.court.slice(),sel=m.sel;
   const ent=sel.filter(i=>old.indexOf(i)<0),lea=old.filter(x=>x!=null&&sel.indexOf(x)<0);
@@ -4963,13 +4968,13 @@ root.addEventListener('click',function(e){
     else toast('Toca el último punto para corregir.');return}
   if(a==='sel'){const ti=+d.t,pi=+d.p;UI.sel=(UI.sel&&UI.sel.t===ti&&UI.sel.i===pi)?null:{t:ti,i:pi};render();return}
   if(a==='clock'){if(S.final){toast('El acta está finalizada.');return}if(!S.running&&S.t===0){if(S.per<8){UI.modal={type:'qchg'};render()}else toast('Es el último periodo permitido.');return}S.running=!S.running;render();return}
-  if(a==='tmclose'){UI.tmb=null;render();return}
+  if(a==='tmclose'){const r=UI.tmb&&UI.tmb.run&&!S.final&&S.t>0;UI.tmb=null;if(r){S.running=true;toast('Tiempo muerto terminado: el partido continúa.')}render();return}
   if(a==='foul'){const ti=+d.t,pi=+d.p,i=+d.d,p=TM(ti).players[pi];
     if(i===p.f.length){if(p.out){toast('Ese jugador ya está eliminado.');return}act(function(){addFoul(ti,pi,'P')})}
     else if(i===p.f.length-1){act(function(){removeFoul(ti,pi)})}
     else toast('Toca el último punto para corregir una falta.');return}
   if(a==='tm'){const ti=+d.t,i=+d.d,t=TM(ti);
-    if(i===t.tm){act(function(){t.tm++;addLog(ti,'tiempo muerto ('+t.tm+')',{k:'tm',t:ti});S.running=false;UI.tmb={t:ti,left:600}})}
+    if(i===t.tm){act(function(){t.tm++;addLog(ti,'tiempo muerto ('+t.tm+')',{k:'tm',t:ti});const w=S.running;S.running=false;UI.tmb={t:ti,left:600,run:w}})}
     else if(i===t.tm-1){act(function(){t.tm--;addLog(ti,'corregido tiempo muerto')})}
     else toast('Toca el siguiente punto libre para usar un tiempo muerto.');return}
   if(a==='coach'){const ti=+d.t,i=+d.d,t=TM(ti);
@@ -5116,10 +5121,11 @@ run();
 function close(){alive=false;cancelAnimationFrame(raf);clearInterval(tk);sp.classList.add('out');document.body.classList.remove('sp-open');setTimeout(function(){sp.remove()},700);window.scrollTo(0,0)}
 go.addEventListener('click',close);go.focus({preventScroll:true});
 /* aviso de novedades: sale al entrar y no vuelve hasta que cambie la versión del aviso */
-const NID='v233',nw=document.getElementById('news'),nok=document.getElementById('news-ok');
-let seen=false;try{seen=localStorage.getItem('news-seen')===NID}catch(e){}
-go.addEventListener('click',function(){if(seen||!nw)return;nw.hidden=false;setTimeout(function(){nok.focus({preventScroll:true})},50)});
-if(nok)nok.addEventListener('click',function(){nw.hidden=true;seen=true;try{localStorage.setItem('news-seen',NID)}catch(e){}});})();
+const nw=document.getElementById('news'),nok=document.getElementById('news-ok');
+const LIS=nw?[...nw.querySelectorAll('li[data-n]')]:[],ALL=LIS.map(function(l){return l.dataset.n});
+let seenIds=[];try{const r=localStorage.getItem('news-ids');if(r)seenIds=JSON.parse(r)||[];else{const old=localStorage.getItem('news-seen'),mp={v229:5,v230:6,v231:6,v232:7,v233:8};if(old&&mp[old])seenIds=ALL.slice(0,mp[old])}}catch(e){seenIds=[]}
+go.addEventListener('click',function(){if(!nw)return;let any=false;LIS.forEach(function(l){const u=seenIds.indexOf(l.dataset.n)<0;l.hidden=!u;if(u)any=true});if(!any)return;nw.hidden=false;setTimeout(function(){nok.focus({preventScroll:true})},50)});
+if(nok)nok.addEventListener('click',function(){nw.hidden=true;seenIds=ALL.slice();try{localStorage.setItem('news-ids',JSON.stringify(seenIds))}catch(e){}});})();
 document.addEventListener('pointerdown',function(){window.__lastPD=performance.now()},true);
 initEsteiro(document.getElementById('pane-esteiro-municipal-nuevo'));
 initBetanzos(document.getElementById('pane-betanzos'));
@@ -5400,7 +5406,7 @@ initActa(document.getElementById('ga'));
     daH.textContent=m?(NSN(c)+' contra '+NSN(c)+'. 6 períodos. Sin cambios hasta el 6.º salvo lesión, descalificación o 5 faltas; antes del 5.º cada jugador juega 2 y descansa 2. Con '+(onC(c)*2)+' jugadores el reparto es exacto.'):'Cambios libres. 4 cuartos de 10 minutos.'}
   function NSN(c){return onC(c)}
   daC.addEventListener('change',daFill);daFill();
-  $('pre-auto').addEventListener('click',()=>openO(dau,$('pre-auto')));
+  $('pre-auto').addEventListener('click',()=>{if(CATS[catSel.value]&&daC.value!==catSel.value){daC.value=catSel.value;daFill()}openO(dau,$('pre-auto'))});
   $('dau-go').addEventListener('click',()=>{const c=daC.value,n=+daN.value,q=daQ.value;closeO(dau);
     window.actaAdmin=1;window.actaAuto=1;catSel.value=c;catSel.dispatchEvent(new Event('change'));
     const cfg=[0,1].map(i=>({pl:DEF[i].slice(0,n).sort((a,b)=>a-b).map((num,k)=>({n:num,cap:k===0}))}));
@@ -5945,7 +5951,7 @@ initActa(document.getElementById('ga'));
   function openMod(t){mt=t;sel=ucourt[t].slice();drawMod();$('sc-mod').hidden=false}
   function drawMod(){const nums=G.pl.filter(p=>p.t===mt).map(p=>p.n).sort((a,b)=>a-b),n=sel.length;
     const msg=n>5?'<p class="cb-m ko">OJO: tienes más de 5 jugadores marcados. No podrás continuar hasta dejar 5.</p>':n<5?'<p class="cb-m wa">OJO: tienes menos de 5 jugadores marcados ('+n+'). Puedes continuar.</p>':'<p class="cb-m ok">5 jugadores en pista.</p>';
-    $('sc-mod').innerHTML='<div class="cb-w" role="dialog" aria-modal="true" aria-label="Cambio de jugadores '+(mt?'visitante':'local')+'"><p class="cb-ti">Cambio · '+(mt?'VISITANTE':'LOCAL')+'</p><button type="button" class="cb-clr" data-c="mclr">LIMPIAR SELECCIÓN</button>'+msg+'<div class="cb-g">'+nums.map(x=>{const on=sel.indexOf(x)>=0;return '<button type="button" class="cb-p'+(on?' on':'')+'" data-c="mtog" data-v="'+x+'" aria-pressed="'+on+'"><span class="cb-n">'+x+'</span></button>'}).join('')+'</div><button type="button" class="cb-x" data-c="mclose">CERRAR</button></div>'}
+    $('sc-mod').innerHTML='<div class="cb-w" role="dialog" aria-modal="true" aria-label="Cambio de jugadores '+(mt?'visitante':'local')+'"><p class="cb-ti">Cambio · '+(mt?'VISITANTE':'LOCAL')+'</p><button type="button" class="cb-clr" data-c="mclr">LIMPIAR SELECCIÓN</button>'+msg+'<div class="cb-g">'+nums.map(x=>{const on=sel.indexOf(x)>=0;return '<button type="button" class="cb-p t'+mt+(on?' on':'')+'" data-c="mtog" data-v="'+x+'" aria-pressed="'+on+'"><span class="cb-n">'+x+'</span></button>'}).join('')+'</div><button type="button" class="cb-x" data-c="mclose">CERRAR</button></div>'}
   function same(a,b){return a.length===b.length&&a.every(x=>b.indexOf(x)>=0)}
   function closeMod(){if(sel.length>5){return}
     const base=ucourt[mt].slice();$('sc-mod').hidden=true;
@@ -6089,7 +6095,7 @@ initActa(document.getElementById('ga'));
   const selC=document.getElementById('sel-crono'),selO=document.getElementById('sel-op');
   const ids=[...selC.options].map(o=>o.value).filter(Boolean),subIds=[...selO.options].map(o=>o.value);
   {const n1=ids.length,n2=selO.options.length,t1=document.querySelector('#crono-btn .tg'),t2=document.querySelector('#btn-operador .tg');if(t1)t1.textContent=n1+(n1===1?' consola':' consolas');if(t2)t2.textContent=n2+(n2===1?' contador':' contadores')}
-  const btns=[...document.querySelectorAll('.tile')];
+  const btns=[...document.querySelectorAll('.tile[data-box]')];
   let curBox=null;
   (function(){const $=i=>document.getElementById(i),esc=t=>String(t).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
     const fmt=n=>n>1048576?(n/1048576).toFixed(1)+' MB':Math.max(1,Math.round(n/1024))+' KB';
@@ -6148,6 +6154,63 @@ initActa(document.getElementById('ga'));
   const pane=info.closest('.pane')||info.parentElement;const ps=info.querySelectorAll(':scope>.panel');
   if(ps[0]&&!ps[0].querySelector('details')){const d=document.createElement('details');const sm=document.createElement('summary');sm.textContent='Estado y registro';d.appendChild(sm);while(ps[0].firstChild)d.appendChild(ps[0].firstChild);ps[0].appendChild(d)}
   info.querySelectorAll('details').forEach(function(d){d.removeAttribute('open');d.addEventListener('toggle',function(){pane.classList.toggle('info-open',!!info.querySelector('details[open]'))})})})})();
+/* ===== modo edición: textos, enlaces y fotos + descarga para Vercel (solo con ?editar en la dirección) ===== */
+(function(){
+if(!/editar/i.test(location.search+location.hash))return;
+const P=window.__PRISTINE;if(!P)return;
+const OPS={},ADD=[];let on=true,cur=null,dirty=false,hl=null,uid=0;
+const st=document.createElement('style');
+st.textContent='#ed-ui{position:fixed;left:50%;bottom:10px;transform:translateX(-50%);z-index:2147483000;display:flex;gap:6px;flex-wrap:wrap;justify-content:center;align-items:center;max-width:96vw;background:#101826;color:#fff;border:2px solid #ffd24a;border-radius:14px;padding:8px 10px;font:600 13px system-ui,sans-serif;box-shadow:0 6px 24px rgba(0,0,0,.5)}#ed-ui button{font:700 13px system-ui,sans-serif;border:0;border-radius:9px;padding:9px 12px;background:#2b3a55;color:#fff;cursor:pointer}#ed-ui button.p{background:#ffd24a;color:#111}#ed-ui button.on{background:#2fd27a;color:#052}#ed-ui .m{font-weight:600;opacity:.85;max-width:260px}#ed-pan{position:fixed;left:50%;top:50%;transform:translate(-50%,-50%);z-index:2147483001;background:#fff;color:#111;border-radius:14px;padding:16px;width:min(92vw,420px);font:14px system-ui,sans-serif;box-shadow:0 10px 40px rgba(0,0,0,.6);display:grid;gap:8px}#ed-pan[hidden]{display:none}#ed-pan label{display:grid;gap:3px;font-weight:700;font-size:12px}#ed-pan input{font:15px system-ui,sans-serif;padding:9px;border:1px solid #99a;border-radius:8px}#ed-pan .r{display:flex;gap:8px;justify-content:flex-end;flex-wrap:wrap}#ed-pan button{font:700 14px system-ui,sans-serif;border:0;border-radius:9px;padding:10px 14px;cursor:pointer;background:#e3e8f2;color:#111}#ed-pan button.p{background:#1868c8;color:#fff}#ed-pan button.d{background:#d71f1f;color:#fff}.ed-hl{outline:2px dashed #ffd24a!important;outline-offset:1px;cursor:pointer}.ed-ing{outline:2px solid #2fd27a!important;outline-offset:2px;cursor:text;-webkit-user-select:text;user-select:text}';
+document.head.appendChild(st);
+const ui=document.createElement('div');ui.id='ed-ui';
+ui.innerHTML='<button type="button" id="ed-tg" class="on">Editar: SÍ</button><button type="button" id="ed-add">+ Enlace</button><button type="button" id="ed-dl" class="p">&#11015; Descargar index.html</button><span class="m" id="ed-m">Pulsa un texto, enlace o foto para editarlo. Con «Editar: NO» puedes moverte por la página.</span><input type="file" id="ed-f" accept="image/*" hidden>';
+document.body.appendChild(ui);
+const pan=document.createElement('div');pan.id='ed-pan';pan.hidden=true;document.body.appendChild(pan);
+const $=id=>document.getElementById(id),msg=t=>{$('ed-m').textContent=t};
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const inUi=t=>t.closest&&(t.closest('#ed-ui')||t.closest('#ed-pan'));
+const stat=el=>el.hasAttribute('data-eid')&&[...el.querySelectorAll('*')].every(x=>x.hasAttribute('data-eid'));
+function pickText(t){let e=t.nodeType===1?t:t.parentElement;while(e&&e!==document.body){if(/^(SCRIPT|STYLE|SELECT|OPTION|TEXTAREA|INPUT|IMG|SVG|svg)$/.test(e.tagName))return null;
+  const own=[...e.childNodes].some(n=>n.nodeType===3&&n.textContent.trim());if(own&&stat(e))return e;e=e.parentElement}return null}
+function target(t){if(!t||!t.closest||inUi(t))return null;const ad=t.closest('[data-add]');if(ad)return{k:'add',el:ad};const im=t.closest('img');if(im)return{k:'img',el:im};const a=t.closest('a[href]');if(a)return{k:'a',el:a};const x=pickText(t);return x?{k:'t',el:x}:null}
+function op(el){const id=el.getAttribute('data-eid');return OPS[id]||(OPS[id]={})}
+function commit(){if(!cur)return;const el=cur;cur=null;el.contentEditable='false';el.removeAttribute('contenteditable');el.classList.remove('ed-ing');if(!el.classList.length)el.removeAttribute('class');
+  if(el.innerHTML!==el.__o){op(el).h=el.innerHTML;dirty=true;msg('Texto cambiado. Recuerda descargar el index.html.')}}
+function edit(el){if(cur&&cur!==el)commit();cur=el;el.__o=el.innerHTML;el.contentEditable='true';el.classList.add('ed-ing');el.focus()}
+function setTxt(el,v){el.textContent=v;op(el).h=el.innerHTML;dirty=true}
+function closeP(){pan.hidden=true;pan.innerHTML=''}
+function panel(h,fns){pan.innerHTML=h;pan.hidden=false;Object.keys(fns).forEach(k=>{const b=pan.querySelector('[data-k="'+k+'"]');if(b)b.onclick=fns[k]})}
+function linkPanel(a){const tn=a.querySelector('.tn'),td=a.querySelector('.td'),simple=!tn&&stat(a);
+  if(!tn&&!simple){msg('Este enlace se genera automáticamente y no se puede editar.');return}
+  panel('<b>Editar enlace</b>'+(tn?'<label>Título<input id="ed-a1" value="'+esc(tn.textContent)+'"></label>':'<label>Texto<input id="ed-a1" value="'+esc(a.textContent)+'"></label>')+(td?'<label>Descripción<input id="ed-a2" value="'+esc(td.textContent)+'"></label>':'')+'<label>Dirección (URL)<input id="ed-a3" value="'+esc(a.getAttribute('href'))+'"></label><div class="r"><button data-k="x">Cancelar</button><button class="p" data-k="ok">Aplicar</button></div>',
+   {x:closeP,ok:function(){const v=$('ed-a1').value;if(tn)setTxt(tn,v);else setTxt(a,v);if(td)setTxt(td,$('ed-a2').value);const u=$('ed-a3').value.trim();if(u){a.setAttribute('href',u);op(a).hr=u}dirty=true;closeP();msg('Enlace cambiado. Recuerda descargar el index.html.')}})}
+function renderAdd(){document.querySelectorAll('[data-add]').forEach(x=>x.remove());const ref=document.getElementById('btn-n-drive');if(!ref)return;let prev=ref;
+  ADD.forEach(function(x){const a=document.createElement('a');a.className='tile';a.setAttribute('data-add',x.id);a.href=x.url;a.target='_blank';a.rel='noopener';a.innerHTML='<span class="tn">'+esc(x.title)+'</span><span class="td">'+esc(x.desc)+'</span><span class="tg">ENLACE</span>';prev.after(a);prev=a})}
+function addPanel(item){const n=!item;item=item||{id:++uid,title:'',desc:'',url:'https://'};
+  panel('<b>'+(n?'Nuevo enlace (en Normativa)':'Editar enlace añadido')+'</b><label>Título<input id="ed-b1" value="'+esc(item.title)+'"></label><label>Descripción<input id="ed-b2" value="'+esc(item.desc)+'"></label><label>Dirección (URL)<input id="ed-b3" value="'+esc(item.url)+'"></label><div class="r">'+(n?'':'<button class="d" data-k="del">Eliminar</button>')+'<button data-k="x">Cancelar</button><button class="p" data-k="ok">Guardar</button></div>',
+   {x:closeP,del:function(){ADD.splice(ADD.indexOf(item),1);renderAdd();dirty=true;closeP()},ok:function(){item.title=$('ed-b1').value||'Enlace';item.desc=$('ed-b2').value;item.url=$('ed-b3').value.trim()||'#';if(n)ADD.push(item);renderAdd();dirty=true;closeP();msg('Enlace guardado. Recuerda descargar el index.html.')}})}
+function img(el){if(!el.hasAttribute('data-eid')){msg('Esta imagen se genera automáticamente y no se puede cambiar.');return}
+  const f=$('ed-f');f.value='';f.onchange=function(){const file=f.files[0];if(!file)return;const rd=new FileReader();rd.onload=function(){const keep=/svg|gif/.test(file.type)||(file.type==='image/png'&&file.size<1500000);
+    if(keep){el.src=rd.result;op(el).s=rd.result;dirty=true;msg('Foto cambiada. Recuerda descargar el index.html.');return}
+    const im=new Image();im.onload=function(){const m=1600,k=Math.min(1,m/Math.max(im.width,im.height)),c=document.createElement('canvas');c.width=Math.round(im.width*k);c.height=Math.round(im.height*k);c.getContext('2d').drawImage(im,0,0,c.width,c.height);const u=c.toDataURL('image/jpeg',.85);el.src=u;op(el).s=u;dirty=true;msg('Foto cambiada. Recuerda descargar el index.html.')};im.src=rd.result};rd.readAsDataURL(file)};f.click()}
+function build(){const d=new DOMParser().parseFromString(P,'text/html');
+  Object.keys(OPS).forEach(function(id){const el=d.querySelector('[data-eid="'+id+'"]');if(!el)return;const o=OPS[id];if(o.h!=null)el.innerHTML=o.h;if(o.hr!=null)el.setAttribute('href',o.hr);if(o.s!=null)el.setAttribute('src',o.s)});
+  const ref=d.getElementById('btn-n-drive');d.querySelectorAll('[data-add]').forEach(x=>x.remove());
+  if(ref){let prev=ref;ADD.forEach(function(x){const a=d.createElement('a');a.className='tile';a.setAttribute('href',x.url);a.setAttribute('target','_blank');a.setAttribute('rel','noopener');a.innerHTML='<span class="tn">'+esc(x.title)+'</span><span class="td">'+esc(x.desc)+'</span><span class="tg">ENLACE</span>';prev.after(a);prev=a})}
+  return '<!doctype html>\n'+d.documentElement.outerHTML}
+$('ed-dl').addEventListener('click',function(){commit();let h;try{h=build()}catch(e){msg('No se pudo preparar el archivo: '+e.message);return}
+  const b=new Blob([h],{type:'text/html'}),u=URL.createObjectURL(b),a=document.createElement('a');a.href=u;a.download='index.html';document.body.appendChild(a);a.click();a.remove();setTimeout(function(){URL.revokeObjectURL(u)},4000);dirty=false;msg('Descargado index.html ('+Math.round(h.length/1024)+' KB). Súbelo a Vercel.')});
+$('ed-tg').addEventListener('click',function(){commit();closeP();on=!on;this.textContent='Editar: '+(on?'SÍ':'NO');this.classList.toggle('on',on);if(hl){hl.classList.remove('ed-hl');hl=null}msg(on?'Pulsa un texto, enlace o foto para editarlo.':'Navega por la página con normalidad. Pulsa «Editar: NO» para volver a editar.')});
+$('ed-add').addEventListener('click',function(){commit();addPanel(null)});
+['pointerdown','pointerup','mousedown','mouseup','touchstart','touchend'].forEach(function(ev){window.addEventListener(ev,function(e){if(!on||inUi(e.target)||(cur&&cur.contains(e.target)))return;e.stopPropagation()},true)});
+window.addEventListener('click',function(e){if(!on||inUi(e.target))return;if(cur&&cur.contains(e.target)){e.stopPropagation();return}
+  e.preventDefault();e.stopPropagation();commit();const t=target(e.target);if(!t){msg('Ahí no hay nada editable. Prueba con un texto, enlace o foto.');return}
+  if(t.k==='t')edit(t.el);else if(t.k==='img')img(t.el);else if(t.k==='a')linkPanel(t.el);else if(t.k==='add'){const it=ADD.find(x=>String(x.id)===t.el.getAttribute('data-add'));if(it)addPanel(it)}},true);
+window.addEventListener('mouseover',function(e){if(!on)return;const t=target(e.target);if(hl)hl.classList.remove('ed-hl');hl=t&&t.el!==cur?t.el:null;if(hl)hl.classList.add('ed-hl')},true);
+window.addEventListener('beforeunload',function(e){if(dirty){e.preventDefault();e.returnValue=''}});
+window.addEventListener('keydown',function(e){if(e.key==='Escape'&&cur)commit()},true);
+document.addEventListener('paste',function(e){if(cur&&cur.contains(e.target)){e.preventDefault();document.execCommand('insertText',false,(e.clipboardData||window.clipboardData).getData('text/plain'))}},true);
+})();
 </script>
 
 </body></html>
